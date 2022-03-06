@@ -1,7 +1,7 @@
 ## # Start and Main Menu
 When the player enters the game, the first screen they see is the Tetris logo and an animation of fireworks exploding above a castle with an Arabian design.Clicking on the next image will redirect you to the principal menu of the game.
 
-![image](https://user-images.githubusercontent.com/100155339/156935332-db4777ca-6bd9-486f-aad9-abe46a6c86fd.png)
+![image](https://user-images.githubusercontent.com/100155339/156936283-54c60a62-2c09-43d6-9378-50a8072158d2.png)
 
 On the left of a screen, a video of the game will be displayed. You can see how the game is, as if someone was playing and some instructions to help us. This video is very useful to give an idea of what the user is going to play. Down in the middle we can see the highest score, the rounds and the credits.
 
