@@ -1,5 +1,5 @@
 ## Start and Main Menu
-When the player enters the game, the first screen they see is the Tetris logo and an animation of fireworks exploding above a castle with an Arabian design.Clicking on the next image will redirect you to the principal menu of the game.
+When the player enters the game, the first screen they see is the Tetris logo and an animation of fireworks exploding above a castle with an Rusian design.Clicking on the next image will redirect you to the principal menu of the game.
 
 ![image](https://user-images.githubusercontent.com/100155339/156936373-f3c48b69-f4af-43a8-a69a-d458fc7fee2e.png)
 
@@ -19,4 +19,10 @@ After the high score screen, the game will start and the pieces will go down one
 
 
 ![image](https://user-images.githubusercontent.com/100155339/156937092-01199d5c-02ac-4553-ba12-f2bcf7ee5b55.png)
+
+## Level/Game Completed
+
+If the level is exceeded, a message appears that says "Bonus for low puzzle" where it will go around the board until it finds the highest piece and will give a corresponding score. Then if you don't click or anything, a person will appear doing a "Cossack dance"
+
+![image](https://user-images.githubusercontent.com/100155339/156937164-91b40628-38c6-443e-93a8-ba2e53e9c123.png)
 
