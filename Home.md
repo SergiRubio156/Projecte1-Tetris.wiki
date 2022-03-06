@@ -35,3 +35,10 @@ If the level is exceeded, a message appears that says "Bonus for low puzzle" whe
 ## Heads Up Display Analysis
 
 ![image](https://user-images.githubusercontent.com/100155339/156938082-e5dbc296-b141-4c57-bb29-7a7a197c720d.png)
+
+* Green color: This screen shows the total score you have and the total lines you have completed.
+* Yellow color: Tells us the next piece that appears.
+* Red Color: It tells us the lines that we need to go to the next level.
+* Blue color: When there are 5 lines left to go to the next level, a 5 will appear in the square above, and it will go down from square to 0.
+* Orange color: To the right of the screen it will tell us the statistics of our game
+* Black color: As I said before, that square tells us the highest score, the round we are currently in, and the credits we have.
