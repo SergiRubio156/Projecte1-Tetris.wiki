@@ -32,3 +32,6 @@ If the level is exceeded, a message appears that says "Bonus for low puzzle" whe
 
 ![image](https://user-images.githubusercontent.com/100155339/156937164-91b40628-38c6-443e-93a8-ba2e53e9c123.png)
 
+## Heads Up Display Analysis
+
+![image](https://user-images.githubusercontent.com/100155339/156936283-54c60a62-2c09-43d6-9378-50a8072158d2.png)
