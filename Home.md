@@ -17,8 +17,14 @@ After the high score screen, the game will start and the pieces will go down one
 
 ![image](https://user-images.githubusercontent.com/100155339/156936779-8945a5f2-cb01-4496-9cdc-b427a3545ff9.png)
 
+As we said, if the mountain of blocks reaches the top, a "GAME OVER" will appear in the upper left.
 
 ![image](https://user-images.githubusercontent.com/100155339/156937092-01199d5c-02ac-4553-ba12-f2bcf7ee5b55.png)
+
+If you don't insert any coins after a while it will ask you to choose some initials to save it in the score, once you choose your 3 letters you will be redirected to the high score table.
+
+![image](https://user-images.githubusercontent.com/100155339/156937896-9d02aa86-d140-4d21-bf4b-756a565fec11.png)
+
 
 ## Level/Game Completed
 
