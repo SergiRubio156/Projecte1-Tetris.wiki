@@ -12,3 +12,7 @@ As soon as there are enough coins to play with, a screen will appear with all th
 ![image](https://user-images.githubusercontent.com/100155339/156936250-7921c3c7-f617-4d1d-941b-7388ece3eba3.png)
 
 ## In Game Screens
+
+After the high score screen, the game will start and the pieces will go down one by one. If a second player wants to join, there must be at least 1 credit (bottom in the middle the credits will appear) and, by pressing start, he will enter the game with his partner. With two players nothing changes, it will be the same but on the right
+
+![image](https://user-images.githubusercontent.com/100155339/156936779-8945a5f2-cb01-4496-9cdc-b427a3545ff9.png)
