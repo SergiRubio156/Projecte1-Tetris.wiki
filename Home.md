@@ -32,6 +32,10 @@ If the level is exceeded, a message appears that says "Bonus for low puzzle" whe
 
 ![image](https://user-images.githubusercontent.com/100155339/156937164-91b40628-38c6-443e-93a8-ba2e53e9c123.png)
 
+The game is completed at level 100 and the initials of the best score are added to the board, the only way out is by losing the game.
+
+![image](https://user-images.githubusercontent.com/100155339/156938398-e15c98e4-3431-42bf-928f-c4b79c8533b1.png)
+
 ## Heads Up Display Analysis
 
 ![image](https://user-images.githubusercontent.com/100155339/156938082-e5dbc296-b141-4c57-bb29-7a7a197c720d.png)
