@@ -34,4 +34,3 @@ If the level is exceeded, a message appears that says "Bonus for low puzzle" whe
 
 ## Heads Up Display Analysis
 
-![image](https://user-images.githubusercontent.com/100155339/156936283-54c60a62-2c09-43d6-9378-50a8072158d2.png)
